@@ -1,0 +1,37 @@
+-- add data fields
+-- INSERT INTO categories(name, image_url) VALUES
+--  ('Laptop', '/categories/laptop.jpg'),
+--  ('Phone', '/categories/phone.jpg'),
+--  ('Monitor', '/categories/monitor.jpg'),
+--  ('PC', '/categories/pc.webp'),
+--  ('Gaming gear', '/categories/gaming_gear.jpg'),
+--  ('Tivi', '/categories/tivi.jpg'),
+--  ('Speaker', '/categories/speaker.jpg');
+
+-- select * from categories
+-- INSERT INTO products (name, slug, description, price, stock, image_url, category_id, status, created_at)
+-- VALUES
+-- -- iPhone 17 Pro Max
+-- ('iPhone 17 Pro Max',
+--  'iphone-17-pro-max',
+--  'iPhone 17 Pro Max – thế hệ mới với chip A19 Bionic, màn hình Super Retina XDR, camera nâng cấp vượt trội và hiệu năng mạnh mẽ, mang lại trải nghiệm đỉnh cao cho người dùng yêu công nghệ.',
+--  39990000.00,
+--  50,
+--  '/products/phone/iphone17promax.webp',
+--  4,
+--  'ACTIVE',
+--  NOW()
+-- ),
+
+-- -- Turbo 4 Pro
+-- ('Turbo 4 Pro',
+--  'turbo-4-pro',
+--  'Turbo 4 Pro – chiếc smartphone mạnh mẽ, hiệu năng ổn định, camera sắc nét và pin dung lượng lớn. Thiết kế hiện đại, tối ưu cho cả công việc lẫn giải trí.',
+--  12990000.00,
+--  80,
+--  '/products/phone/turbo4pro.jpg',
+--  4,
+--  'ACTIVE',
+--  NOW()
+-- );
+select * from products
